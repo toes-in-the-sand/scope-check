@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "scope-check"
+version = "0.1.0"
+description = "Standalone plan-scope verification for multi-file plans"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+
+[project.scripts]
+scope-check = "scope_check.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["scope_check*"]
